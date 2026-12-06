@@ -11,3 +11,4 @@ Photos from Wikimedia Commons, cropped to a 256x256 square and compressed.
 | bigben.jpg | https://commons.wikimedia.org/wiki/File:Elizabeth_Tower_and_the_north_front_of_the_Palace_of_Westminster,_London.jpg | Christian David | CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) |
 | machu-picchu.jpg | https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Peru_(2210052373).jpg | Joe Ross | CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0) |
 | taj-mahal.jpg | https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Agra,_India_edit3.jpg | Yann; edited by King of Hearts; derivative work: Jbarta | CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) |
+| giza.jpg | https://commons.wikimedia.org/wiki/File:Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg | Douwe C. van der Zee | CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) |

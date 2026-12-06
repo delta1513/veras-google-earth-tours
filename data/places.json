@@ -76,6 +76,18 @@
           "thumbnail": "/thumbs/taj-mahal.jpg"
         }
       ]
+    },
+    {
+      "id": "egypt-north",
+      "lat": 29.0,
+      "lng": 31.0,
+      "places": [
+        {
+          "name": "Pyramids",
+          "url": "https://earth.google.com/web/@29.9792,31.1342,110a,800d,35y,0h,60t,0r",
+          "thumbnail": "/thumbs/giza.jpg"
+        }
+      ]
     }
   ]
 }

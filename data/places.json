@@ -88,6 +88,18 @@
           "thumbnail": "/thumbs/giza.jpg"
         }
       ]
+    },
+    {
+      "id": "japan-central",
+      "lat": 36.0,
+      "lng": 138.0,
+      "places": [
+        {
+          "name": "Fuji",
+          "url": "https://earth.google.com/web/@35.3606,138.7274,3750a,60000d,35y,0h,60t,0r",
+          "thumbnail": "/thumbs/fuji.jpg"
+        }
+      ]
     }
   ]
 }

@@ -21,6 +21,11 @@
           "name": "Butterflies",
           "url": "https://earth.google.com/web/@48.5645,-123.4392,70a,300d,35y,0h,60t,0r",
           "thumbnail": "/thumbs/butterflies.jpg"
+        },
+        {
+          "name": "Raptors",
+          "url": "https://earth.google.com/web/@48.7746,-123.6998,20a,300d,35y,0h,60t,0r",
+          "thumbnail": "/thumbs/raptors.jpg"
         }
       ]
     },

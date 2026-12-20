@@ -105,6 +105,18 @@
           "thumbnail": "/thumbs/fuji.jpg"
         }
       ]
+    },
+    {
+      "id": "zambia-south",
+      "lat": -16.0,
+      "lng": 27.0,
+      "places": [
+        {
+          "name": "Victoria Falls",
+          "url": "https://earth.google.com/web/@-17.9243,25.8572,890a,5000d,35y,0h,60t,0r",
+          "thumbnail": "/thumbs/victoria-falls.jpg"
+        }
+      ]
     }
   ]
 }

@@ -15,3 +15,4 @@ Photos from Wikimedia Commons, cropped to a 256x256 square and compressed.
 | fuji.jpg | https://commons.wikimedia.org/wiki/File:View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg | Suicasmo | CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) |
 | raptors.jpg | https://commons.wikimedia.org/wiki/File:Bald_eagle_about_to_fly_in_Alaska_(2016).jpg | Andy Morffew from Itchen Abbas, Hampshire, UK | CC BY 2.0 |
 | victoria-falls.jpg | https://commons.wikimedia.org/wiki/File:Cataratas_Victoria,_Zambia-Zimbabue,_2018-07-27,_DD_04.jpg | Diego Delso | CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) |
+| great-wall.jpg | https://commons.wikimedia.org/wiki/File:The_Great_Wall_of_China_at_Jinshanling-edit.jpg | Severin.stalder | CC BY-SA 3.0 |

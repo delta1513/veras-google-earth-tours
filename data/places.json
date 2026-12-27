@@ -117,6 +117,18 @@
           "thumbnail": "/thumbs/victoria-falls.jpg"
         }
       ]
+    },
+    {
+      "id": "china-north",
+      "lat": 38.0,
+      "lng": 112.0,
+      "places": [
+        {
+          "name": "Great Wall",
+          "url": "https://earth.google.com/web/@40.4314,116.5644,470a,4000d,35y,0h,60t,0r",
+          "thumbnail": "/thumbs/great-wall.jpg"
+        }
+      ]
     }
   ]
 }
